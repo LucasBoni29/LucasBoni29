@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=220&section=header&text=Lucas%20Boni%20dos%20Santos&fontSize=44&fontColor=ede9fe&fontAlignY=36&desc=Engenheiro%20de%20Software%20%C2%B7%20AI-Driven%20%26%20Agentic%20Development&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="./assets/header.svg" alt="Lucas Boni dos Santos" width="100%"/>
 
 <a href="https://github.com/LucasBoni29">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Engenheiro+de+Software+%C2%B7+Java;Sistemas+financeiros+regulados+pelo+BACEN;AI-Driven+%26+Agentic+Development;Microsservi%C3%A7os+%C2%B7+Kafka+%C2%B7+Kubernetes+%C2%B7+CI%2FCD" alt="Typing SVG"/>
@@ -14,8 +14,8 @@
 
 <br/><br/>
 
-<a href="https://github.com/LucasBoni29?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-1e1b4b?style=for-the-badge&logo=githubpages&logoColor=a78bfa"/></a>
-<a href="https://www.linkedin.com/in/lucas-boni-dos-santos-a7281a235"><img src="https://img.shields.io/badge/LinkedIn-312e81?style=for-the-badge&logo=linkedin&logoColor=c4b5fd"/></a>
+<a href="https://github.com/LucasBoni29?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-1e1b4b?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2E3OGJmYSIgZD0iTTIwIDZoLTRWNGMwLTEuMTEtLjg5LTItMi0yaC00Yy0xLjExIDAtMiAuODktMiAydjJINGMtMS4xMSAwLTEuOTkuODktMS45OSAyTDIgMTljMCAxLjExLjg5IDIgMiAyaDE2YzEuMTEgMCAyLS44OSAyLTJWOGMwLTEuMTEtLjg5LTItMi0yem0tNiAwaC00VjRoNHYyeiIvPjwvc3ZnPg%3D%3D"/></a>
+<a href="https://www.linkedin.com/in/lucas-boni-dos-santos-a7281a235"><img src="https://img.shields.io/badge/LinkedIn-312e81?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2M0YjVmZCIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uODUgMS42MzctMS43NTEgMy4zNy0xLjc1MSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B"/></a>
 <a href="mailto:santosboni2002@gmail.com"><img src="https://img.shields.io/badge/Email-4c1d95?style=for-the-badge&logo=gmail&logoColor=ddd6fe"/></a>
 <a href="https://github.com/LucasBoni29"><img src="https://img.shields.io/badge/GitHub-5b21b6?style=for-the-badge&logo=github&logoColor=ede9fe"/></a>
 
@@ -23,7 +23,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=LucasBoni29&style=flat-square&color=7c3aed&label=Visualiza%C3%A7%C3%B5es"/>
 <a href="https://github.com/LucasBoni29?tab=followers"><img src="https://img.shields.io/github/followers/LucasBoni29?style=flat-square&logo=github&logoColor=c4b5fd&label=Seguidores&color=6d28d9&labelColor=1e1b4b"/></a>
-<a href="https://github.com/LucasBoni29?tab=repositories"><img src="https://img.shields.io/github/stars/LucasBoni29?style=flat-square&logo=github&logoColor=c4b5fd&label=Estrelas&color=4f46e5&labelColor=1e1b4b"/></a>
 
 </div>
 
@@ -275,9 +274,9 @@ aberto_a:
 <div align="center">
 
 <a href="mailto:santosboni2002@gmail.com"><img src="https://img.shields.io/badge/Gmail-santosboni2002-4c1d95?style=for-the-badge&logo=gmail&logoColor=ede9fe&labelColor=1e1b4b"/></a>
-<a href="https://www.linkedin.com/in/lucas-boni-dos-santos-a7281a235"><img src="https://img.shields.io/badge/LinkedIn-Lucas%20Boni%20dos%20Santos-312e81?style=for-the-badge&logo=linkedin&logoColor=c4b5fd&labelColor=1e1b4b"/></a>
+<a href="https://www.linkedin.com/in/lucas-boni-dos-santos-a7281a235"><img src="https://img.shields.io/badge/LinkedIn-Lucas%20Boni%20dos%20Santos-312e81?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2M0YjVmZCIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uODUgMS42MzctMS43NTEgMy4zNy0xLjc1MSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&labelColor=1e1b4b"/></a>
 <a href="https://github.com/LucasBoni29"><img src="https://img.shields.io/badge/GitHub-LucasBoni29-5b21b6?style=for-the-badge&logo=github&logoColor=ede9fe&labelColor=1e1b4b"/></a>
-<a href="https://github.com/LucasBoni29?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Reposit%C3%B3rios-6d28d9?style=for-the-badge&logo=githubpages&logoColor=ede9fe&labelColor=1e1b4b"/></a>
+<a href="https://github.com/LucasBoni29?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Reposit%C3%B3rios-6d28d9?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2VkZTlmZSIgZD0iTTIwIDZoLTRWNGMwLTEuMTEtLjg5LTItMi0yaC00Yy0xLjExIDAtMiAuODktMiAydjJINGMtMS4xMSAwLTEuOTkuODktMS45OSAyTDIgMTljMCAxLjExLjg5IDIgMiAyaDE2YzEuMTEgMCAyLS44OSAyLTJWOGMwLTEuMTEtLjg5LTItMi0yem0tNiAwaC00VjRoNHYyeiIvPjwvc3ZnPg%3D%3D&labelColor=1e1b4b"/></a>
 
 </div>
 
@@ -287,6 +286,6 @@ aberto_a:
 
 <i>"Software confiável não é o que nunca falha, é o que foi pensado para falhar bem."</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:1e1b4b&height=120&section=footer" width="100%"/>
+<img src="./assets/footer.svg" alt="" width="100%"/>
 
 </div>

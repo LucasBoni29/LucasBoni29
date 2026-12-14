@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="0.5" stop-color="#4c1d95"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#1e1b4b" stop-opacity="0.35"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#ede9fe;font-weight:700;font-size:46px;letter-spacing:1px;opacity:0;animation:fade 1.2s ease-out .2s forwards}
+      .d{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#c4b5fd;font-weight:500;font-size:19px;letter-spacing:2px;opacity:0;animation:fade 1.2s ease-out .7s forwards}
+      @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    </style>
+  </defs>
+  <path d="M0 0H1200V170C1100 205 1000 215 880 195C760 175 660 140 540 150C420 160 330 205 210 210C130 213 60 200 0 185Z" fill="url(#bg)"/>
+  <text class="t" x="600" y="98" text-anchor="middle">Lucas Boni dos Santos</text>
+  <text class="d" x="600" y="140" text-anchor="middle">ENGENHEIRO DE SOFTWARE · AI-DRIVEN &amp; AGENTIC DEVELOPMENT</text>
+</svg>
